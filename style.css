@@ -1,0 +1,129 @@
+body{
+    background-color: #263445;
+}
+.cv {
+    background-color: #142d4e;
+    border: 10px;
+    border-radius: 10px;
+    margin: 21px;
+    text-align: center;
+    padding: 10px;
+}
+.cv h1 {
+    color: beige;
+}
+.cv h3 {
+    color:grey;
+}
+.cv button {
+    color: burlywood;
+    border: none;
+    border-radius: 14px;
+    padding: auto;
+    cursor: pointer;
+}
+.main {
+    background-color: blanchedalmond;
+    border: 10px;
+    border-radius: 10px; 
+    margin: 21px;
+    padding: 20px;
+    display: flex;
+}
+
+.main img {
+    width: 200px;
+    border: 10px;
+    border-radius: 100px;
+}
+.main h2 {
+    color: #142d4e;
+}
+.main p {
+    color: #171717;
+}
+.main button {
+    color: #142d4e;
+    border: 10px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+.skills {
+    background-color: blanchedalmond;
+    border: 10px;
+    border-radius: 10px;
+    margin: 21px;
+    padding: 20px;
+    box-sizing: border-box;
+} 
+.skills h2 {
+    color: #142d4e;
+}
+.skills p {
+    color: #171717;
+}
+.myskills {
+    background-color: #142d4e;
+    box-sizing: border-box;
+    gap: 14px;
+    display: flex;
+    border: 10px;
+    border-radius: 10px;
+    padding: 14px;
+}
+.myskills h3 {
+    color: blanchedalmond;
+}
+.myskills p {
+    color: burlywood;
+}
+.experience {
+    background-color: blanchedalmond;
+    border: 10px;
+    border-radius: 10px;
+    margin: 21px;
+    padding: 14px;
+}
+.experience h2 {
+    color: #142d4e;
+}
+.level {
+    background-color: #142d4e;
+    border: 10px;
+    border-radius: 10px;
+
+}
+.level img {
+    width: 200px;
+    border-radius: 100px;
+}
+.level h3 {
+    color: blanchedalmond;
+}
+.level h5 {
+ color: bisque;
+}
+.level p {
+    color: burlywood;
+}
+.contact {
+    background-color: #142d4e;
+    border: 10px;
+    border-radius: 10px;
+    margin: 21px;
+    padding: 10px;
+}
+.contact h2 {
+    color: blanchedalmond;
+}
+.contact p {
+    color: goldenrod;
+}
+.contact button {
+ cursor: pointer;    
+ background-color: blanchedalmond;
+ color: goldenrod;
+}
+
+
+
